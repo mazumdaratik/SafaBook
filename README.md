@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # SafaBook-inspired bilingual book landing page
 
 A responsive, static HTML/CSS/JavaScript landing page with four sections: bestseller combo, two featured titles, a 2x2 individual-book grid, and order details. Bengali and English copy are included.
@@ -39,3 +40,7 @@ The checkout is currently a front-end demo. It calculates totals and downloads a
 - Responsive desktop and mobile layouts.
 - Google Fonts are loaded remotely; a system-font fallback is provided.
 - Sample prices, delivery fees, page branding, and book details should be reviewed before publishing.
+=======
+# SafaBook
+Book Selling Website for Safabook
+>>>>>>> 45779912316383dbb28ed81ace3e497050a369be
